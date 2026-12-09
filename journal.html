@@ -156,6 +156,8 @@ a {
     margin: 20px auto;
     color: #39362f;
 }
+</style>
+</head>
 
 .journal-hero p {
     max-width: 650px;
@@ -379,89 +381,193 @@ a {
     background: #65523d;
     transform: translateY(-2px);
 }
-
-/* COMPARISON */
-
-.comparison-wrap {
-    overflow-x: auto;
-    margin: 27px 0;
-    border-radius: 9px;
-}
-
-.comparison {
-    width: 100%;
-    border-collapse: collapse;
-    min-width: 620px;
-    background: #fff;
-}
-
-.comparison th,
-.comparison td {
-    padding: 15px;
-    text-align: left;
-    border: 1px solid #e9e3da;
-    font-size: 12px;
-}
-
-.comparison th {
-    background: #eee9df;
-    color: #51483d;
-    font-weight: 700;
-}
-
+    
 /* CONTENT SECTIONS */
 
 .content-section {
-    padding: 45px 0;
-    border-bottom: 1px solid #e8e1d7;
+    max-width: 850px;
+    margin: 65px auto;
     scroll-margin-top: 30px;
 }
 
 .content-section h2 {
-    margin-top: 0;
+    margin-bottom: 18px;
+}
+
+.content-section h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 600;
+}
+
+/* COMPARISON TABLE */
+
+.comparison-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 28px 0;
+    border: 1px solid #e8e1d7;
+    border-radius: 10px;
+}
+
+.comparison-table {
+    width: 100%;
+    min-width: 570px;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+.comparison-table th {
+    background: #eee9df;
+    color: #514638;
+    text-align: left;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 15px;
+}
+
+.comparison-table td {
+    padding: 15px;
+    border-top: 1px solid #eee8df;
+    color: #69645b;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.comparison-table td:first-child {
+    color: #494238;
+    font-weight: 700;
+}
+
+/* QUICK TIPS */
+
+.tip-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px;
+    margin: 25px 0;
+}
+
+.tip-card {
+    background: #f3efe8;
+    border: 1px solid #e8e1d7;
+    border-radius: 10px;
+    padding: 22px;
+}
+
+.tip-card h3 {
+    margin: 0 0 9px;
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    color: #514638;
+}
+
+.tip-card p {
+    margin: 0;
+    font-size: 13px;
+}
+
+/* FAQ */
+
+.faq-list {
+    margin-top: 25px;
 }
 
 .faq-item {
-    padding: 20px 0;
     border-bottom: 1px solid #e8e1d7;
+    padding: 21px 0;
 }
 
 .faq-item h3 {
-    margin: 0 0 8px;
+    font-family: 'DM Sans', sans-serif;
     font-size: 15px;
+    margin: 0 0 9px;
+    color: #494238;
 }
 
 .faq-item p {
     margin: 0;
-}
-
-/* EDITORIAL DISCLOSURE */
-
-.editorial-note {
-    background: #eee9df;
-    padding: 28px;
-    border-radius: 10px;
-    margin: 40px 0;
-}
-
-.editorial-note h3 {
-    font-family: 'Playfair Display', serif;
-    margin-top: 0;
-    font-size: 23px;
-    color: #514638;
-}
-
-.editorial-note p {
     font-size: 13px;
-    color: #69645b;
-    margin-bottom: 8px;
 }
 
-/* MOBILE RESPONSIVE */
+/* ARTICLE END NOTE */
 
-@media (max-width: 850px) {
+.article-disclaimer {
+    background: #f3efe8;
+    border-radius: 10px;
+    padding: 23px;
+    margin: 45px 0;
+    color: #756b5e;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+.site-footer {
+    background: #eee9df;
+    padding: 48px 6% 25px;
+    margin-top: 75px;
+}
+
+.footer-inner {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 40px;
+}
+
+.footer-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 700;
+    color: #554633;
+    margin-bottom: 12px;
+}
+
+.footer-column h3 {
+    color: #514638;
+    font-size: 13px;
+    margin: 0 0 14px;
+}
+
+.footer-column p,
+.footer-column a {
+    color: #756b5e;
+    font-size: 12px;
+    line-height: 2;
+}
+
+.footer-column a {
+    display: block;
+    text-decoration: none;
+}
+
+.footer-column a:hover {
+    color: #a17d54;
+}
+
+.footer-bottom {
+    max-width: 1100px;
+    margin: 35px auto 0;
+    padding-top: 18px;
+    border-top: 1px solid #ddd4c7;
+    color: #887e71;
+    font-size: 11px;
+    text-align: center;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 760px) {
     .header {
-        padding: 14px 5%;
+        min-height: 70px;
+        padding: 12px 5%;
+    }
+
+    .logo {
+        font-size: 26px;
     }
 
     .menu-toggle {
@@ -476,44 +582,23 @@ a {
         right: 0;
         background: #faf8f3;
         border-bottom: 1px solid #e8e1d7;
-        padding: 15px 6% 22px;
+        padding: 18px 6%;
         flex-direction: column;
-        align-items: stretch;
-        gap: 0;
-        box-shadow: 0 12px 20px rgba(60,45,25,.07);
+        align-items: flex-start;
+        gap: 17px;
     }
 
     .navigation.open {
         display: flex;
     }
 
-    .navigation a {
-        padding: 12px 0;
-        border-bottom: 1px solid #eee9df;
-        font-size: 13px;
-    }
-
-    .navigation a:last-child {
-        border-bottom: none;
-    }
-}
-
-@media (max-width: 700px) {
     .journal-hero {
-        padding: 62px 20px;
-    }
-
-    .journal-hero h1 {
-        font-size: 40px;
-    }
-
-    .journal-hero p {
-        font-size: 13px;
+        padding: 65px 20px;
     }
 
     .article-container {
-        margin: 40px auto;
-        padding: 0 18px;
+        margin: 42px auto;
+        padding: 0 19px;
     }
 
     .article-intro h2,
@@ -523,7 +608,7 @@ a {
 
     .product-layout {
         grid-template-columns: 1fr;
-        gap: 24px;
+        gap: 25px;
     }
 
     .product-image {
@@ -531,136 +616,143 @@ a {
     }
 
     .product-image img {
-        height: 225px;
+        height: 230px;
     }
 
     .product-heading h2 {
         font-size: 25px;
     }
 
-    .contents {
-        padding: 22px;
+    .tip-grid {
+        grid-template-columns: 1fr;
     }
 
-    .editorial-note {
-        padding: 22px;
+    .footer-inner {
+        grid-template-columns: 1fr;
+        gap: 25px;
     }
 }
 
-@media (max-width: 380px) {
-    .journal-hero h1 {
-        font-size: 34px;
+@media (max-width: 400px) {
+    .product-heading {
+        gap: 11px;
     }
 
     .product-heading h2 {
         font-size: 22px;
     }
+
+    .product-number {
+        width: 37px;
+        height: 37px;
+        font-size: 11px;
+    }
 }
 </style>
 </head>
-
+    
 <body>
 
 <div class="announcement">
-Thoughtful skincare information for better choices
+    SIMPLE SKINCARE. INFORMED CHOICES.
 </div>
 
 <header class="header">
 
-<a href="index.html" class="logo">SkinScope</a>
+    <a href="index.html" class="logo">SkinScope</a>
 
-<button class="menu-toggle"
-        id="menuToggle"
-        aria-label="Open navigation menu"
-        aria-expanded="false"
-        aria-controls="mainNavigation">
-    <span></span>
-    <span></span>
-    <span></span>
-</button>
+    <button class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
 
-<nav class="navigation" id="mainNavigation">
-    <a href="index.html">Home</a>
-    <a href="skincare.html">Skincare</a>
-    <a href="ingredients.html">Ingredients</a>
-    <a href="products.html">Products</a>
-    <a href="grooming.html">Grooming</a>
-    <a href="journal.html" class="active">Journal</a>
-    <a href="reviews.html">Reviews</a>
-</nav>
+    <nav class="navigation" id="navigation">
+        <a href="index.html">Home</a>
+        <a href="skincare.html">Skincare</a>
+        <a href="ingredients.html">Ingredients</a>
+        <a href="products.html">Products</a>
+        <a href="grooming.html">Hair & Grooming</a>
+        <a href="journal.html" class="active">Journal</a>
+    </nav>
 
 </header>
 
+<!-- HERO SECTION -->
+
 <section class="journal-hero">
+
     <div class="hero-inner">
 
-        <div class="eyebrow">SkinScope Journal · Skincare Guide</div>
+        <div class="eyebrow">THE SKINCARE JOURNAL</div>
 
         <h1>Best Face Wash for Oily Skin</h1>
 
         <p>
-            A closer look at five popular facial cleansers, their ingredients,
-            intended uses and what to consider before choosing one.
+            Explore five face washes for oily skin, understand their
+            key ingredients and compare their features before choosing
+            a cleanser that suits your skincare needs.
         </p>
 
         <div class="article-meta">
-            FACE CLEANSERS &nbsp;·&nbsp; PRODUCT GUIDE &nbsp;·&nbsp; SKINCARE
+            SKINCARE GUIDE &nbsp; · &nbsp; PRODUCT COMPARISON
         </div>
 
     </div>
+
 </section>
+
+<!-- ARTICLE CONTENT -->
 
 <main class="article-container">
 
-<section class="article-intro">
+    <section class="article-intro">
 
-    <h2>Finding the Right Cleanser for Oily Skin</h2>
+        <h2>Finding the Right Face Wash for Oily Skin</h2>
 
-    <p>
-        Oily skin produces more sebum than it needs. This can leave the face
-        looking shiny and may contribute to clogged pores and acne for some
-        people. A suitable cleanser helps remove excess oil, sweat, sunscreen
-        and everyday dirt without leaving the skin feeling excessively dry.
-    </p>
+        <p>
+            Oily skin often produces excess sebum, which can leave the
+            face looking shiny and may contribute to clogged pores.
+            A suitable face wash helps remove everyday dirt, sweat,
+            sunscreen and excess oil.
+        </p>
 
-    <p>
-        Choosing a face wash is not simply about finding the strongest
-        oil-removing formula. A cleanser that leaves your skin tight or
-        uncomfortable may not be the right choice. The aim is to find a
-        formula that cleans effectively while respecting the skin barrier.
-    </p>
+        <p>
+            However, a cleanser should not leave your skin feeling
+            excessively tight or stripped. The goal is to cleanse
+            effectively while supporting the skin barrier.
+        </p>
 
-    <p>
-        Below, we look at five cleansers from different brands. Each has a
-        different formulation and intended use, so the best choice depends
-        on your skin's needs and tolerance.
-    </p>
+        <div class="note">
+            <strong>Important:</strong> No single cleanser works for
+            everyone. Skin sensitivity, acne concerns and individual
+            tolerance all matter when choosing a face wash.
+        </div>
 
-    <div class="note">
-        <strong>Before you choose:</strong>
-        These products are an editorial shortlist, not a clinical ranking
-        or a claim that every product suits everyone. Always check the
-        current product packaging and ingredient list.
-    </div>
+    </section>
 
-    <div class="contents">
+    <!-- TABLE OF CONTENTS -->
 
-        <h3>In This Article</h3>
+    <nav class="contents" aria-label="Article contents">
+
+        <h3>In This Guide</h3>
 
         <ol>
             <li><a href="#minimalist">Minimalist Salicylic + LHA Cleanser</a></li>
-            <li><a href="#cerave">CeraVe Foaming Oil-Free Cleanser</a></li>
+            <li><a href="#cerave">CeraVe Foaming Cleanser</a></li>
             <li><a href="#cetaphil">Cetaphil Oily Skin Cleanser</a></li>
-            <li><a href="#neutrogena">Neutrogena Deep Clean Facial Cleanser</a></li>
+            <li><a href="#neutrogena">Neutrogena Deep Clean Cleanser</a></li>
             <li><a href="#bioderma">Bioderma Sébium Gel Moussant</a></li>
             <li><a href="#comparison">Quick Comparison</a></li>
-            <li><a href="#choosing">How to Choose a Face Wash</a></li>
-            <li><a href="#faqs">Frequently Asked Questions</a></li>
+            <li><a href="#choosing">How to Choose</a></li>
+            <li><a href="#faq">Frequently Asked Questions</a></li>
         </ol>
 
-    </div>
-
-</section>
+    </nav>
+</main>
 
 <!-- PRODUCT 01: MINIMALIST -->
 
@@ -676,80 +768,44 @@ Thoughtful skincare information for better choices
         <div class="product-image">
             <img
                 src="https://beminimalist.co/cdn/shop/files/SalicylicCleanserNew.jpg?v=1756796206&width=480"
-                alt="Minimalist Salicylic and LHA cleanser packaging"
+                alt="Minimalist Salicylic LHA 2 percent cleanser"
                 loading="lazy">
         </div>
 
         <div class="product-info">
 
-            <span class="product-tag">OILY & ACNE-PRONE SKIN</span>
+            <span class="product-tag">EXFOLIATING CLEANSER</span>
 
             <p>
-                Minimalist Salicylic + LHA 2% Cleanser is an exfoliating
-                facial cleanser designed for people who experience excess
-                oil, clogged pores and recurring blackheads.
+                This cleanser features salicylic acid and LHA,
+                ingredients commonly used in skincare products
+                formulated for oily and blemish-prone skin.
             </p>
 
-            <p>
-                Unlike a basic cleansing formula, this product combines
-                exfoliating ingredients that are commonly used in skincare
-                routines focused on pore congestion. Its suitability depends
-                on your skin's sensitivity and tolerance.
-            </p>
-
-            <h3>Key Ingredients</h3>
-
-            <div class="ingredient-detail">
-                <strong>Salicylic Acid (BHA)</strong>
-                <p>
-                    Salicylic acid is an oil-soluble beta hydroxy acid.
-                    It can help exfoliate within pores and loosen the
-                    build-up associated with blackheads and clogged pores.
-                </p>
-            </div>
-
-            <div class="ingredient-detail">
-                <strong>LHA (Capryloyl Salicylic Acid)</strong>
-                <p>
-                    LHA is a derivative of salicylic acid used for
-                    exfoliation. It is often included in formulations
-                    targeting uneven texture and pore congestion.
-                </p>
-            </div>
-
-            <h3>What Does It Offer?</h3>
+            <h3>Key Features</h3>
 
             <ul>
-                <li>Designed for oily and acne-prone skin.</li>
-                <li>Contains exfoliating ingredients targeting clogged pores.</li>
-                <li>May help with the appearance of blackheads and uneven texture.</li>
-                <li>Provides a cleansing option for people who tolerate exfoliating formulas.</li>
+                <li>Contains salicylic acid and LHA.</li>
+                <li>Designed for cleansing oily skin.</li>
+                <li>Exfoliating ingredients help address clogged pores.</li>
             </ul>
 
             <h3>Who May Consider It?</h3>
 
             <p>
-                People with oily skin who experience blackheads or clogged
-                pores may consider this cleanser. It may be less suitable
-                for people whose skin is already dry, irritated or sensitive
-                to exfoliating ingredients.
+                People with oily or blemish-prone skin who are looking
+                for a cleanser containing exfoliating ingredients.
+                Those with sensitive or easily irritated skin should
+                introduce it cautiously.
             </p>
 
-            <h3>Things to Consider</h3>
+            <h3>Our Take</h3>
 
-            <ul>
-                <li>Exfoliating cleansers can cause dryness or irritation.</li>
-                <li>Do not combine multiple strong exfoliating products without considering irritation risk.</li>
-                <li>Introduce it cautiously and monitor how your skin responds.</li>
-                <li>Use moisturizer and broad-spectrum sunscreen as part of your skincare routine.</li>
-            </ul>
-
-            <div class="note">
-                <strong>SkinScope Note:</strong>
-                This cleanser is worth considering when clogged pores and
-                excess oil are your main concerns. However, a stronger
-                exfoliating formula is not automatically a better cleanser.
-            </div>
+            <p>
+                An option worth considering if excess oil and clogged
+                pores are among your main skincare concerns. Avoid
+                combining too many exfoliating products at once.
+            </p>
 
             <a
                 class="product-link"
@@ -765,6 +821,7 @@ Thoughtful skincare information for better choices
 
 </section>
 
+
 <!-- PRODUCT 02: CERAVE -->
 
 <section class="product-section" id="cerave">
@@ -779,91 +836,43 @@ Thoughtful skincare information for better choices
         <div class="product-image">
             <img
                 src="https://www.ceraveindia.com/-/media/project/loreal/brand-sites/cerave/americas/in/scx/products/pdp/packshots/v2/foaming-cleanser/in-fc-1-2-lg.webp?hash=581FCC97E0CA36B8ED5639E4C69F0CF8&rev=-1"
-                alt="CeraVe Foaming Oil-Free Cleanser packaging"
+                alt="CeraVe Foaming Oil-Free Cleanser"
                 loading="lazy">
         </div>
 
         <div class="product-info">
 
-            <span class="product-tag">NORMAL TO OILY SKIN</span>
+            <span class="product-tag">DAILY CLEANSER</span>
 
             <p>
-                CeraVe Foaming Oil-Free Cleanser is designed for normal-to-oily
-                skin. Its foaming formula helps remove excess oil, dirt and
-                everyday impurities while incorporating ingredients that
-                support the skin barrier.
+                CeraVe Foaming Cleanser is designed to remove excess
+                oil, dirt and everyday impurities. Its formula
+                includes ceramides and niacinamide.
             </p>
 
-            <p>
-                One of its distinguishing features is its combination of
-                cleansing agents with skin-supporting ingredients. This
-                makes it an option to consider if you want a daily cleanser
-                without focusing exclusively on exfoliation.
-            </p>
-
-            <h3>Key Ingredients</h3>
-
-            <div class="ingredient-detail">
-                <strong>Ceramides</strong>
-                <p>
-                    Ceramides are lipids naturally found in the skin barrier.
-                    They help maintain the barrier's structure and reduce
-                    moisture loss.
-                </p>
-            </div>
-
-            <div class="ingredient-detail">
-                <strong>Niacinamide</strong>
-                <p>
-                    Niacinamide, also known as vitamin B3, is used in
-                    skincare to support the skin barrier and improve
-                    the appearance of uneven skin tone.
-                </p>
-            </div>
-
-            <div class="ingredient-detail">
-                <strong>Hyaluronic Acid</strong>
-                <p>
-                    Hyaluronic acid is a humectant that attracts and
-                    retains water, helping support skin hydration.
-                </p>
-            </div>
-
-            <h3>What Does It Offer?</h3>
+            <h3>Key Features</h3>
 
             <ul>
-                <li>Designed for normal-to-oily skin.</li>
-                <li>Helps remove excess oil and everyday impurities.</li>
-                <li>Includes three commonly used skin-supporting ingredients.</li>
-                <li>Non-comedogenic formulation.</li>
-                <li>Fragrance-free formulation, according to the product information.</li>
+                <li>Contains three essential ceramides.</li>
+                <li>Includes niacinamide.</li>
+                <li>Designed to cleanse without unnecessarily stripping the skin.</li>
             </ul>
 
             <h3>Who May Consider It?</h3>
 
             <p>
-                People with normal-to-oily skin looking for a straightforward
-                daily cleanser may consider this option. It may also appeal
-                to people who prefer a cleanser focused on everyday cleansing
-                rather than a dedicated exfoliating formula.
+                People looking for a daily cleanser for normal to oily
+                skin, particularly those who prefer a straightforward
+                cleansing routine.
             </p>
 
-            <h3>Things to Consider</h3>
+            <h3>Our Take</h3>
 
-            <ul>
-                <li>Foaming cleansers do not suit every skin type.</li>
-                <li>Some people with sensitive or dry skin may experience tightness.</li>
-                <li>It is a cleanser, not a dedicated acne treatment.</li>
-                <li>Individual results depend on skin type and tolerance.</li>
-            </ul>
-
-            <div class="note">
-                <strong>SkinScope Note:</strong>
-                CeraVe offers a different approach from exfoliating cleansers.
-                Its focus is everyday cleansing alongside barrier-supporting
-                ingredients. It may be worth considering if you want a
-                relatively straightforward daily option.
-            </div>
+            <p>
+                A practical option for a basic cleansing routine.
+                Consider your skin's sensitivity and how it feels
+                after washing before making it your regular cleanser.
+            </p>
 
             <a
                 class="product-link"
@@ -878,7 +887,7 @@ Thoughtful skincare information for better choices
     </div>
 
 </section>
-  
+
 <!-- PRODUCT 03: CETAPHIL -->
 
 <section class="product-section" id="cetaphil">
@@ -893,81 +902,43 @@ Thoughtful skincare information for better choices
         <div class="product-image">
             <img
                 src="https://www.cetaphil.in/dw/image/v2/bggn_prd/on/demandware.static/-/Sites-galderma-in-m-catalog/default/dw2803e62d/OSC%20Revive%20A%2B/OSC%20236ml/ATF/1.%20FoP.png?q=85&sh=900&sm=fit&sw=900"
-                alt="Cetaphil Oily Skin Cleanser packaging"
+                alt="Cetaphil Oily Skin Cleanser"
                 loading="lazy">
         </div>
 
         <div class="product-info">
 
-            <span class="product-tag">OILY & COMBINATION SKIN</span>
+            <span class="product-tag">OILY SKIN CLEANSER</span>
 
             <p>
-                Cetaphil Oily Skin Cleanser is developed for people with
-                oily and combination skin. It is designed to remove
-                excess surface oil, dirt and everyday impurities while
-                cleansing the face.
+                Cetaphil Oily Skin Cleanser is formulated for skin
+                that tends to produce excess oil. It is intended to
+                remove everyday impurities while cleansing the skin.
             </p>
 
-            <p>
-                Unlike products that focus primarily on exfoliation,
-                this cleanser is positioned around everyday cleansing
-                for skin that tends to produce excess sebum.
-            </p>
-
-            <h3>Understanding the Formula</h3>
-
-            <div class="ingredient-detail">
-                <strong>Cleansing Agents</strong>
-                <p>
-                    Cleansing agents help lift and remove surface oil,
-                    dirt, sunscreen residue and other everyday impurities
-                    during washing.
-                </p>
-            </div>
-
-            <div class="ingredient-detail">
-                <strong>Market-Specific Formulation</strong>
-                <p>
-                    Product ingredients can differ between countries
-                    and may change over time. Refer to the current
-                    Indian packaging for the complete ingredient list.
-                </p>
-            </div>
-
-            <h3>What Does It Offer?</h3>
+            <h3>Key Features</h3>
 
             <ul>
-                <li>Specifically marketed for oily skin.</li>
-                <li>Also intended for combination skin.</li>
-                <li>Designed to remove excess surface oil and impurities.</li>
-                <li>Can be considered for a basic daily cleansing routine.</li>
+                <li>Designed for oily and combination skin.</li>
+                <li>Helps remove excess oil and everyday impurities.</li>
+                <li>Suitable for consideration in a daily cleansing routine.</li>
             </ul>
 
             <h3>Who May Consider It?</h3>
 
             <p>
-                People whose main concern is excess oil and who want
-                a cleanser specifically marketed for oily skin may
-                consider this product.
+                People with oily or combination skin looking for a
+                cleanser specifically developed for their skin type.
             </p>
 
-            <h3>Things to Consider</h3>
+            <h3>Our Take</h3>
 
-            <ul>
-                <li>Check the current ingredient list if you are sensitive to fragrance.</li>
-                <li>It is a cleanser, not a standalone acne treatment.</li>
-                <li>It may not address persistent clogged pores on its own.</li>
-                <li>Stop using it if you experience persistent irritation.</li>
-            </ul>
-
-            <div class="note">
-                <strong>SkinScope Note:</strong>
-                Cetaphil Oily Skin Cleanser is an option to compare
-                if you want a product specifically marketed for
-                oily skin. Check the current Indian ingredient
-                label before purchasing, especially if you have
-                known sensitivities.
-            </div>
+            <p>
+                A straightforward option to consider if you want
+                a cleanser focused on oily skin. Check the current
+                product label for the full ingredient list and usage
+                instructions.
+            </p>
 
             <a
                 class="product-link"
@@ -983,346 +954,430 @@ Thoughtful skincare information for better choices
 
 </section>
 
+
+<!-- PRODUCT 04: NEUTROGENA -->
+
 <section class="product-section" id="neutrogena">
-    <div class="product-image">
-        <img
-            src="https://images.ctfassets.net/3zfcttr0ztpr/xrt5EHZ8uovxqautEnrHf/a429243f8d42c9422d287cc9d69f8ac5/dc_facial-cleanser_200ml-min-en-in?fm=jpg&q=80&w=1920"
-            alt="Neutrogena Deep Clean Facial Cleanser"
-            loading="lazy"
-        >
-    </div>
 
-    <div class="product-content">
-        <span class="product-number">PRODUCT 04</span>
+    <div class="product-heading">
+        <div class="product-number">04</div>
         <h2>Neutrogena Deep Clean Facial Cleanser</h2>
-        <p class="product-subtitle">A cleanser designed to remove excess oil and everyday impurities.</p>
-
-        <p>
-            Neutrogena Deep Clean Facial Cleanser is an option to consider
-            if your skin tends to become oily and you prefer a cleanser
-            that focuses on removing excess oil and surface impurities.
-        </p>
-
-        <div class="ingredient-detail">
-            <h3>Key points</h3>
-            <ul>
-                <li>Designed for cleansing oily and normal-to-oily skin.</li>
-                <li>Helps remove excess oil and everyday impurities.</li>
-                <li>Check the current ingredient label for the exact formula.</li>
-                <li>Some people may find fragranced or stronger-feeling cleansers irritating.</li>
-            </ul>
-        </div>
-
-        <div class="product-verdict">
-            <h3>Who may consider it?</h3>
-            <p>
-                People with oily skin who want a straightforward daily cleanser.
-                If your skin feels tight, dry or irritated after washing,
-                consider switching to a gentler formula.
-            </p>
-        </div>
-
-        <a class="product-link"
-           href="https://www.neutrogena.in/face/facial-cleansers-and-scrubs/deep-clean-facial-cleanser"
-           target="_blank"
-           rel="noopener noreferrer">
-            View on Neutrogena's official website
-        </a>
     </div>
+
+    <div class="product-layout">
+
+        <div class="product-image">
+            <img
+                src="https://images.ctfassets.net/3zfcttr0ztpr/xrt5EHZ8uovxqautEnrHf/a429243f8d42c9422d287cc9d69f8ac5/dc_facial-cleanser_200ml-min-en-in?fm=jpg&q=80&w=1920"
+                alt="Neutrogena Deep Clean Facial Cleanser"
+                loading="lazy">
+        </div>
+
+        <div class="product-info">
+
+            <span class="product-tag">DEEP-CLEANSING OPTION</span>
+
+            <p>
+                Neutrogena Deep Clean Facial Cleanser is designed
+                to cleanse the face and remove everyday dirt,
+                excess oil and impurities.
+            </p>
+
+            <h3>Key Features</h3>
+
+            <ul>
+                <li>Designed for facial cleansing.</li>
+                <li>Helps remove surface oil and impurities.</li>
+                <li>Can be considered by people looking for a deeper-cleansing feel.</li>
+            </ul>
+
+            <h3>Who May Consider It?</h3>
+
+            <p>
+                People with oily skin who prefer a cleanser that
+                focuses on removing excess oil and everyday buildup.
+                Those with sensitive skin should check the ingredient
+                list carefully.
+            </p>
+
+            <h3>Our Take</h3>
+
+            <p>
+                Consider how your skin feels after using it.
+                A cleanser should leave your face comfortable,
+                not excessively dry or tight.
+            </p>
+
+            <a
+                class="product-link"
+                href="https://www.neutrogena.in/face/facial-cleansers-and-scrubs/deep-clean-facial-cleanser"
+                target="_blank"
+                rel="noopener noreferrer">
+                View Official Product ↗
+            </a>
+
+        </div>
+
+    </div>
+
 </section>
+
+<!-- PRODUCT 05: BIODERMA -->
 
 <section class="product-section" id="bioderma">
-    <div class="product-image">
-        <img
-            src="https://www.bioderma-india.in/sites/in/files/styles/product_packshot_slider/public/products/Mainpackshot_Sebium-Gel-moussant-F400ml-28664B-MADDec25.png?itok=GxIsKQvl"
-            alt="Bioderma Sébium Gel Moussant"
-            loading="lazy"
-        >
-    </div>
 
-    <div class="product-content">
-        <span class="product-number">PRODUCT 05</span>
+    <div class="product-heading">
+        <div class="product-number">05</div>
         <h2>Bioderma Sébium Gel Moussant</h2>
-        <p class="product-subtitle">A foaming cleansing gel for combination and oily skin.</p>
-
-        <p>
-            Bioderma Sébium Gel Moussant is formulated for combination
-            and oily skin. Its foaming gel format helps cleanse the skin
-            and remove excess oil without relying on a scrub.
-        </p>
-
-        <div class="ingredient-detail">
-            <h3>Key points</h3>
-            <ul>
-                <li>Designed for combination and oily skin.</li>
-                <li>Contains zinc sulfate and copper sulfate in its formula.</li>
-                <li>Foaming gel texture.</li>
-                <li>Check the current packaging for the complete ingredient list.</li>
-            </ul>
-        </div>
-
-        <div class="product-verdict">
-            <h3>Who may consider it?</h3>
-            <p>
-                People with combination or oily skin who prefer a foaming
-                cleanser. As with any cleanser, monitor how your skin feels
-                after use; switch to a gentler option if it becomes dry
-                or uncomfortable.
-            </p>
-        </div>
-
-        <a class="product-link"
-           href="https://www.bioderma-india.in/our-products/sebium/gel-moussant"
-           target="_blank"
-           rel="noopener noreferrer">
-            View on Bioderma's official website
-        </a>
     </div>
+
+    <div class="product-layout">
+
+        <div class="product-image">
+            <img
+                src="https://www.bioderma-india.in/sites/in/files/styles/product_packshot_slider/public/products/Mainpackshot_Sebium-Gel-moussant-F400ml-28664B-MADDec25.png?itok=GxIsKQvl"
+                alt="Bioderma Sebium Gel Moussant cleanser"
+                loading="lazy">
+        </div>
+
+        <div class="product-info">
+
+            <span class="product-tag">PURIFYING CLEANSING GEL</span>
+
+            <p>
+                Bioderma Sébium Gel Moussant is a foaming cleansing
+                gel developed for combination to oily skin. It is
+                designed to cleanse the skin and remove everyday
+                impurities.
+            </p>
+
+            <h3>Key Features</h3>
+
+            <ul>
+                <li>Designed for combination to oily skin.</li>
+                <li>Foaming gel cleanser texture.</li>
+                <li>Suitable for facial cleansing and, according to the product directions, other areas.</li>
+            </ul>
+
+            <h3>Who May Consider It?</h3>
+
+            <p>
+                People with combination or oily skin looking for
+                a dedicated foaming cleansing gel.
+            </p>
+
+            <h3>Our Take</h3>
+
+            <p>
+                An option to consider if you prefer a gel-based
+                cleanser. As with any cleanser, monitor your skin
+                for dryness or irritation.
+            </p>
+
+            <a
+                class="product-link"
+                href="https://www.bioderma-india.in/our-products/sebium/gel-moussant"
+                target="_blank"
+                rel="noopener noreferrer">
+                View Official Product ↗
+            </a>
+
+        </div>
+
+    </div>
+
 </section>
 
-<section class="article-section" id="comparison">
-    <span class="section-eyebrow">AT A GLANCE</span>
-    <h2>Compare the five face washes</h2>
-    <p class="section-intro">
-        Use this table as a starting point. The best cleanser is the one
-        that cleans your skin without leaving it irritated or uncomfortably dry.
+
+<!-- QUICK COMPARISON -->
+
+<section class="content-section" id="comparison">
+
+    <h2>Quick Comparison</h2>
+
+    <p>
+        Here is a simple overview of the five cleansers covered
+        in this guide. Product suitability depends on your skin's
+        individual needs and tolerance.
     </p>
 
     <div class="comparison-wrap">
-        <table class="comparison">
+
+        <table class="comparison-table">
+
             <thead>
                 <tr>
                     <th>Product</th>
-                    <th>Skin type</th>
-                    <th>What to know</th>
+                    <th>Type</th>
+                    <th>Main Focus</th>
                 </tr>
             </thead>
+
             <tbody>
+
                 <tr>
-                    <td>Minimalist Salicylic + LHA 2% Cleanser</td>
-                    <td>Oily, acne-prone</td>
-                    <td>Contains exfoliating ingredients; monitor for dryness.</td>
+                    <td>Minimalist Salicylic + LHA</td>
+                    <td>Exfoliating cleanser</td>
+                    <td>Oily and blemish-prone skin</td>
                 </tr>
+
                 <tr>
-                    <td>CeraVe Foaming Oil-Free Cleanser</td>
-                    <td>Normal to oily</td>
-                    <td>Contains ceramides and niacinamide.</td>
+                    <td>CeraVe Foaming Cleanser</td>
+                    <td>Foaming cleanser</td>
+                    <td>Normal to oily skin</td>
                 </tr>
+
                 <tr>
                     <td>Cetaphil Oily Skin Cleanser</td>
-                    <td>Oily, combination</td>
-                    <td>A cleanser option for everyday cleansing.</td>
+                    <td>Daily cleanser</td>
+                    <td>Oily and combination skin</td>
                 </tr>
+
                 <tr>
-                    <td>Neutrogena Deep Clean Facial Cleanser</td>
-                    <td>Normal to oily</td>
-                    <td>Check the current ingredient label and fragrance.</td>
+                    <td>Neutrogena Deep Clean</td>
+                    <td>Facial cleanser</td>
+                    <td>Removing excess oil and impurities</td>
                 </tr>
+
                 <tr>
                     <td>Bioderma Sébium Gel Moussant</td>
-                    <td>Combination, oily</td>
-                    <td>Foaming gel with zinc and copper sulfate.</td>
+                    <td>Foaming gel</td>
+                    <td>Combination to oily skin</td>
                 </tr>
+
             </tbody>
+
         </table>
+
     </div>
 
-    <p class="small-note">
-        This is a product comparison, not a clinical ranking. Formulas and
-        ingredient lists can change. Always check the packaging available
-        in your region before purchasing.
-    </p>
+    <div class="note">
+        This is a feature comparison, not a scientific ranking.
+        The most suitable cleanser depends on your skin type,
+        sensitivity, ingredient tolerance and budget.
+    </div>
+
 </section>
 
-<section class="article-section" id="choosing">
-    <span class="section-eyebrow">THE BUYING GUIDE</span>
-    <h2>How to choose the right face wash for oily skin</h2>
+<!-- HOW TO CHOOSE -->
+
+<section class="content-section" id="choosing">
+
+    <h2>How to Choose the Right Face Wash</h2>
 
     <p>
-        Oily skin does not automatically need a powerful or harsh cleanser.
-        A good face wash should remove excess oil, sweat and dirt while
-        respecting your skin barrier.
+        Choosing a cleanser is not about finding the strongest
+        formula. It is about finding one that cleans your skin
+        effectively without causing unnecessary dryness or irritation.
     </p>
 
-    <h3>1. Understand your skin's needs</h3>
-    <p>
-        Oily skin often has a noticeable shine, especially around the
-        forehead, nose and chin. Combination skin may feel oily in some
-        areas and normal or dry in others. Choose a cleanser based on
-        how your skin actually behaves.
-    </p>
+    <div class="tip-grid">
 
-    <h3>2. Look for a suitable formula</h3>
+        <div class="tip-card">
+            <h3>01. Understand Your Skin</h3>
+            <p>
+                Consider whether your skin is oily, combination,
+                sensitive or acne-prone before choosing a cleanser.
+            </p>
+        </div>
+
+        <div class="tip-card">
+            <h3>02. Check Ingredients</h3>
+            <p>
+                Understand the role of ingredients such as salicylic
+                acid, niacinamide and ceramides.
+            </p>
+        </div>
+
+        <div class="tip-card">
+            <h3>03. Avoid Over-Cleansing</h3>
+            <p>
+                Washing too frequently or using harsh products
+                can leave your skin dry and uncomfortable.
+            </p>
+        </div>
+
+        <div class="tip-card">
+            <h3>04. Keep It Consistent</h3>
+            <p>
+                Use a cleanser according to its directions and
+                maintain a simple skincare routine.
+            </p>
+        </div>
+
+    </div>
+
+    <h3>A Basic Routine for Oily Skin</h3>
+
     <ul>
-        <li>Choose a gentle cleanser that does not leave your skin feeling tight.</li>
-        <li>Look for oil-free or non-comedogenic products when suitable.</li>
-        <li>Salicylic acid may help with clogged pores, but it can irritate some skin.</li>
-        <li>If your skin is sensitive, consider a simpler, fragrance-free formula.</li>
+        <li><strong>Morning:</strong> Gentle cleanser, moisturizer and sunscreen.</li>
+        <li><strong>Evening:</strong> Cleanser and moisturizer.</li>
+        <li><strong>Additional products:</strong> Introduce active ingredients carefully and avoid unnecessary combinations.</li>
     </ul>
 
-    <h3>3. Avoid over-cleansing</h3>
-    <p>
-        Washing repeatedly or scrubbing aggressively can irritate your
-        skin. For most people, cleansing up to twice daily and after
-        sweating is a reasonable starting point.
-    </p>
-
-    <h3>4. Do not skip moisturizer</h3>
-    <p>
-        Oily skin still needs hydration. After cleansing, apply a light
-        moisturizer that suits your skin. During the day, use a
-        broad-spectrum sunscreen with SPF 30 or higher.
-    </p>
-
-    <h3>5. Give your skin time to respond</h3>
-    <p>
-        Avoid changing several skincare products at once. Introduce
-        products gradually and stop using a product if it causes
-        persistent irritation.
-    </p>
-
-    <p>
-        <strong>Dermatologist guidance:</strong>
-        The American Academy of Dermatology recommends gentle cleansing,
-        avoiding scrubbing, and using suitable moisturizer even for oily skin.
-        <a href="https://www.aad.org/public/everyday-care/skin-care-basics/dry/oily-skin"
-           target="_blank" rel="noopener noreferrer">
-            Read the dermatologists' guidance.
-        </a>
-    </p>
 </section>
 
-<section class="article-section" id="faqs">
-    <span class="section-eyebrow">COMMON QUESTIONS</span>
-    <h2>Frequently asked questions</h2>
+
+<!-- FAQ SECTION -->
+
+<section class="content-section" id="faq">
+
+    <h2>Frequently Asked Questions</h2>
 
     <div class="faq-list">
-        <details class="faq-item">
-            <summary>How many times should I wash my face if I have oily skin?</summary>
-            <p>
-                A practical starting point is twice daily: once in the
-                morning and once at night. Cleanse after heavy sweating
-                as needed. Avoid repeatedly washing just to remove shine.
-            </p>
-        </details>
 
-        <details class="faq-item">
-            <summary>Is salicylic acid face wash good for oily skin?</summary>
+        <div class="faq-item">
+            <h3>1. How often should oily skin be washed?</h3>
             <p>
-                Salicylic acid can help loosen material inside clogged
-                pores. However, it may cause dryness or irritation.
-                It is not necessary for everyone with oily skin.
+                Most people can start with cleansing twice daily,
+                once in the morning and once in the evening.
+                Adjust if your skin becomes dry or irritated.
             </p>
-        </details>
+        </div>
 
-        <details class="faq-item">
-            <summary>Should I use moisturizer after washing my face?</summary>
+        <div class="faq-item">
+            <h3>2. Is salicylic acid useful for oily skin?</h3>
             <p>
-                Yes. Oily skin still needs hydration. Choose a lightweight
-                moisturizer that feels comfortable and does not leave
-                your skin excessively greasy.
+                Salicylic acid is an exfoliating ingredient that
+                can help address clogged pores. It may not suit
+                everyone, particularly people with sensitive skin.
             </p>
-        </details>
+        </div>
 
-        <details class="faq-item">
-            <summary>Can a face wash completely clear acne?</summary>
+        <div class="faq-item">
+            <h3>3. Can oily skin need moisturizer?</h3>
             <p>
-                Not necessarily. A cleanser is one part of a skincare
-                routine, not a complete acne treatment. Persistent,
-                painful or scarring acne should be assessed by a dermatologist.
+                Yes. Oily skin still needs hydration. Choose a
+                moisturizer that feels comfortable and suits
+                your skin.
             </p>
-        </details>
+        </div>
 
-        <details class="faq-item">
-            <summary>Can I use two different exfoliating face washes?</summary>
+        <div class="faq-item">
+            <h3>4. Does washing your face more often reduce oil?</h3>
             <p>
-                Using multiple exfoliating cleansers can increase the
-                chance of irritation. Start with one suitable cleanser
-                and avoid combining products simply to make your routine stronger.
+                Not necessarily. Excessive cleansing can irritate
+                the skin. Follow a consistent routine rather than
+                repeatedly washing your face.
             </p>
-        </details>
+        </div>
 
-        <details class="faq-item">
-            <summary>How do I know if my cleanser is too harsh?</summary>
+        <div class="faq-item">
+            <h3>5. Which cleanser is best for everyone?</h3>
             <p>
-                Persistent tightness, dryness, burning or irritation
-                after cleansing may mean the product is not suitable
-                for your skin. Consider switching to a gentler cleanser.
+                There is no universally best cleanser. Skin type,
+                sensitivity, ingredients, budget and personal
+                tolerance all influence the choice.
             </p>
-        </details>
+        </div>
+
     </div>
+
 </section>
 
-<section class="article-section editorial-note">
-    <span class="section-eyebrow">OUR EDITORIAL APPROACH</span>
-    <h2>Making informed skincare choices</h2>
+
+<!-- DISCLAIMER -->
+
+<div class="article-disclaimer">
+
+    <strong>Editorial Disclaimer</strong>
+
     <p>
-        SkinScope aims to make skincare information easier to understand.
-        Product descriptions in this article are based on general product
-        information and are intended to help readers compare options.
+        SkinScope provides general skincare education and product
+        information. Product descriptions are not medical advice
+        or a guarantee of results. Always check the latest
+        manufacturer information, ingredient list and directions
+        before purchasing or using a product.
     </p>
+
     <p>
-        This article is educational and is not a substitute for
-        professional medical advice, diagnosis or treatment. Individual
-        results and product tolerance vary. Check the latest product
-        packaging and manufacturer information before use.
+        If you have persistent acne, irritation or another skin
+        concern, consider speaking with a qualified dermatologist.
     </p>
-    <p>
-        <strong>Affiliate transparency:</strong>
-        The product links in this article currently lead to the
-        manufacturers' websites. If affiliate links are added in the
-        future, SkinScope will clearly disclose that relationship
-        wherever those links appear.
-    </p>
-</section>
+
+</div>
+
 
 </main>
 
-<footer class="footer">
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
     <div class="footer-inner">
-        <div class="footer-brand">
-            <a href="index.html" class="logo">SkinScope</a>
-            <p>Clearer skincare information. Better-informed choices.</p>
+
+        <div class="footer-column">
+
+            <div class="footer-brand">SkinScope</div>
+
+            <p>
+                Skincare made easier to understand.
+                Explore ingredients, routines and product
+                information to make informed choices.
+            </p>
+
         </div>
 
-        <div class="footer-links">
+        <div class="footer-column">
+
+            <h3>Explore</h3>
+
             <a href="index.html">Home</a>
             <a href="skincare.html">Skincare</a>
-            <a href="products.html">Products</a>
             <a href="ingredients.html">Ingredients</a>
+            <a href="products.html">Products</a>
+            <a href="grooming.html">Hair & Grooming</a>
             <a href="journal.html">Journal</a>
-            <a href="reviews.html">Reviews</a>
+
         </div>
 
-        <p class="footer-bottom">
-            © 2026 SkinScope. All rights reserved.
-        </p>
+        <div class="footer-column">
+
+            <h3>Information</h3>
+
+            <a href="about.html">About SkinScope</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="disclosure.html">Affiliate Disclosure</a>
+
+        </div>
+
     </div>
+
+    <div class="footer-bottom">
+        © 2026 SkinScope. All rights reserved.
+    </div>
+
 </footer>
 
+
+<!-- MOBILE NAVIGATION -->
+
 <script>
-    const menuToggle = document.getElementById('menuToggle');
-    const mainNavigation = document.getElementById('mainNavigation');
 
-    if (menuToggle && mainNavigation) {
-        menuToggle.addEventListener('click', () => {
-            const isOpen = mainNavigation.classList.toggle('open');
+const menuToggle = document.getElementById("menuToggle");
+const navigation = document.getElementById("navigation");
 
-            menuToggle.setAttribute('aria-expanded', String(isOpen));
-            menuToggle.setAttribute(
-                'aria-label',
-                isOpen ? 'Close navigation menu' : 'Open navigation menu'
-            );
-        });
+menuToggle.addEventListener("click", function () {
 
-        mainNavigation.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => {
-                mainNavigation.classList.remove('open');
-                menuToggle.setAttribute('aria-expanded', 'false');
-                menuToggle.setAttribute('aria-label', 'Open navigation menu');
-            });
-        });
-    }
+    const isOpen = navigation.classList.toggle("open");
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+
+});
+
+navigation.querySelectorAll("a").forEach(function (link) {
+
+    link.addEventListener("click", function () {
+
+        navigation.classList.remove("open");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+    });
+
+});
+
 </script>
 
 </body>
