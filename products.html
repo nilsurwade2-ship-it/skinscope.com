@@ -1,12 +1,237 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Browse the SkinScope product directory by skincare category and learn what to consider when choosing products."><title>Products Directory | SkinScope</title><link rel="stylesheet" href="styles.css"></head><body>
-<div class="announcement">Explore product categories with a little more clarity</div><header class="header"><a href="index.html" class="logo"><span class="logo-symbol">S</span>SkinScope</a><button class="menu-toggle" aria-label="Open navigation">☰</button><nav class="navigation"><a href="index.html">Home</a><a href="skincare.html">Skincare</a><a href="ingredients.html">Ingredients</a><a href="products.html">Products</a><a href="grooming.html">Grooming</a><a href="journal.html">Journal</a><a href="reviews.html">Reviews</a></nav><button class="search-button" aria-label="Search">⌕</button><div class="search-panel"><input data-search-input placeholder="Search SkinScope..."><div class="search-results" data-search-results></div></div></header>
-<section class="page-hero"><p class="eyebrow">THE PRODUCT DIRECTORY</p><h1>Explore the essentials.</h1><p>Browse by product type and learn what a product is designed to do. This directory is an educational starting point, not a personalised recommendation or a ranking.</p></section>
-<main class="section"><div class="filter-row"><input data-product-search placeholder="Search product categories..." aria-label="Search products"></div><div class="product-grid">
-<article class="product-card"><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=85" alt="Facial cleanser"><div class="card-body"><span class="pill">Cleansing</span><h3>Face cleansers</h3><p>Designed to remove sunscreen, excess oil, sweat and everyday residue. Consider a gentle formula that does not leave skin feeling uncomfortably tight.</p><a class="button button-light" href="skincare.html#routine">Learn more</a></div></article>
-<article class="product-card"><img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=800&q=85" alt="Moisturiser"><div class="card-body"><span class="pill">Hydration</span><h3>Moisturisers</h3><p>Help reduce water loss and support skin comfort. Look at texture and ingredients such as glycerin, ceramides and petrolatum.</p><a class="button button-light" href="ingredients.html">Explore ingredients</a></div></article>
-<article class="product-card"><img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=85" alt="Sunscreen"><div class="card-body"><span class="pill">Sun care</span><h3>Sunscreens</h3><p>Choose broad-spectrum protection with SPF 30 or higher, and a texture you can apply generously and consistently.</p><a class="button button-light" href="skincare.html#sunscreen">Understand SPF</a></div></article>
-<article class="product-card"><img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=85" alt="Serum bottles"><div class="card-body"><span class="pill">Targeted care</span><h3>Serums</h3><p>Concentrated-feeling leave-on formulas designed around particular ingredients. More steps do not automatically mean better results.</p><a class="button button-light" href="ingredients.html">Explore ingredients</a></div></article>
-<article class="product-card"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=85" alt="Exfoliating skincare"><div class="card-body"><span class="pill">Exfoliation</span><h3>Exfoliants</h3><p>Products containing acids or other exfoliating agents. Overuse can irritate skin; follow the product directions carefully.</p><a class="button button-light" href="ingredients.html">Understand exfoliating acids</a></div></article>
-<article class="product-card"><img src="https://images.unsplash.com/photo-1621607512214-68297480165e?auto=format&fit=crop&w=800&q=85" alt="Haircare and grooming"><div class="card-body"><span class="pill">Personal care</span><h3>Hair & grooming</h3><p>Explore basic haircare and grooming categories, with practical selection considerations.</p><a class="button button-light" href="grooming.html">Explore grooming</a></div></article>
-</div><p class="disclosure">Product links and affiliate recommendations can be added after the site is reviewed and the relevant affiliate programme approves the account. Any future affiliate links should be clearly disclosed. SkinScope does not currently sell products or verify individual retailer listings.</p></main>
-<footer class="footer"><a href="index.html" class="logo">SkinScope</a><p>Understand your skin. Choose with knowledge.</p><div class="footer-links"><a href="about.html">About</a><a href="journal.html">Journal</a><a href="reviews.html">Reviews</a><a href="privacy.html">Privacy</a><a href="disclosure.html">Affiliate disclosure</a></div><p class="copyright">© 2026 SkinScope. Educational content only.</p></footer><script src="script.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore skincare products, face cleansers, moisturisers, sunscreens and ingredients with SkinScope.">
+<title>Products Directory | SkinScope</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="announcement">Explore products. Understand ingredients. Choose with knowledge.</div>
+
+<header class="header">
+<a href="index.html" class="logo"><span class="logo-symbol">S</span>SkinScope</a>
+<button class="menu-toggle" aria-label="Open navigation">☰</button>
+
+<nav class="navigation">
+<a href="index.html">Home</a>
+<a href="skincare.html">Skincare</a>
+<a href="ingredients.html">Ingredients</a>
+<a href="products.html">Products</a>
+<a href="grooming.html">Grooming</a>
+<a href="journal.html">Journal</a>
+<a href="reviews.html">Reviews</a>
+</nav>
+
+<button class="search-button" aria-label="Search">⌕</button>
+<div class="search-panel">
+<input data-search-input placeholder="Search SkinScope...">
+<div class="search-results" data-search-results></div>
+</div>
+</header>
+
+<section class="page-hero">
+<p class="eyebrow">THE SKINSCOPE PRODUCT DIRECTORY</p>
+<h1>Explore the essentials.</h1>
+<p>Understand different skincare product categories, compare formulas and learn what to consider before choosing a product.</p>
+</section>
+
+<main>
+
+<section class="section">
+<div class="section-heading">
+<p class="eyebrow">EXPLORE BY CATEGORY</p>
+<h2>Discover skincare essentials.</h2>
+<p>Start with a product category to understand its purpose and the ingredients commonly found in its formulas.</p>
+</div>
+
+<div class="product-grid">
+
+<article class="product-card">
+<img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=85" alt="Facial cleanser">
+<div class="card-body">
+<span class="pill">Cleansing</span>
+<h3>Face cleansers</h3>
+<p>Remove sunscreen, excess oil, sweat and everyday impurities. Choose a cleanser that leaves your skin comfortable rather than excessively tight.</p>
+<a class="button button-light" href="skincare.html#routine">Learn more</a>
+</div>
+</article>
+
+<article class="product-card">
+<img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=800&q=85" alt="Moisturiser">
+<div class="card-body">
+<span class="pill">Hydration</span>
+<h3>Moisturisers</h3>
+<p>Support hydration and reduce water loss. Common ingredients include glycerin, ceramides, hyaluronic acid and petrolatum.</p>
+<a class="button button-light" href="ingredients.html">Explore ingredients</a>
+</div>
+</article>
+
+<article class="product-card">
+<img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=85" alt="Sunscreen">
+<div class="card-body">
+<span class="pill">Sun protection</span>
+<h3>Sunscreens</h3>
+<p>Broad-spectrum SPF 30 or higher helps protect against UVA and UVB radiation. Consistent application matters.</p>
+<a class="button button-light" href="skincare.html#sunscreen">Understand SPF</a>
+</div>
+</article>
+
+<article class="product-card">
+<img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=85" alt="Serum bottles">
+<div class="card-body">
+<span class="pill">Targeted care</span>
+<h3>Serums</h3>
+<p>Leave-on formulas designed around particular ingredients and skincare concerns. More products do not automatically mean better results.</p>
+<a class="button button-light" href="ingredients.html">Explore ingredients</a>
+</div>
+</article>
+
+<article class="product-card">
+<img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=85" alt="Exfoliating skincare">
+<div class="card-body">
+<span class="pill">Exfoliation</span>
+<h3>Exfoliants</h3>
+<p>Products containing exfoliating ingredients such as AHAs and BHAs. Excessive use can irritate the skin.</p>
+<a class="button button-light" href="ingredients.html">Understand exfoliating acids</a>
+</div>
+</article>
+
+<article class="product-card">
+<img src="https://images.unsplash.com/photo-1621607512214-68297480165e?auto=format&fit=crop&w=800&q=85" alt="Haircare products">
+<div class="card-body">
+<span class="pill">Personal care</span>
+<h3>Hair & grooming</h3>
+<p>Explore everyday haircare and grooming products, their uses and important selection considerations.</p>
+<a class="button button-light" href="grooming.html">Explore grooming</a>
+</div>
+</article>
+
+</div>
+</section>
+
+<section class="section">
+<div class="section-heading">
+<p class="eyebrow">CLEANSER COLLECTION</p>
+<h2>Face washes for oily skin.</h2>
+<p>Five products worth exploring if you have oily or combination skin. Each has a different formula and ingredient profile. This is an educational shortlist, not a ranking or a claim of independent product testing.</p>
+</div>
+
+<div class="product-grid">
+
+<article class="product-card">
+<img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=85" alt="Illustrative cleanser product image">
+<div class="card-body">
+<span class="pill">Gentle gel cleanser</span>
+<h3>Cetaphil Oily Skin Cleanser</h3>
+<p><strong>Suitable for:</strong> Combination and oily skin.</p>
+<p><strong>Key ingredients:</strong> Niacinamide, panthenol and glycerin.</p>
+<p>A low-lather gel cleanser designed to remove excess oil and everyday impurities while maintaining skin comfort. Its formula contains fragrance.</p>
+<a class="button button-light" href="https://www.cetaphil.in/" target="_blank" rel="noopener">Official website</a>
+</div>
+</article>
+
+<article class="product-card">
+<img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=800&q=85" alt="Illustrative cleanser product image">
+<div class="card-body">
+<span class="pill">Foaming cleanser</span>
+<h3>CeraVe Foaming Oil-Free Cleanser</h3>
+<p><strong>Suitable for:</strong> Normal to oily skin.</p>
+<p><strong>Key ingredients:</strong> Ceramides, niacinamide and hyaluronic acid.</p>
+<p>A foaming gel cleanser designed to remove excess oil without unnecessarily stripping the skin. The formula is fragrance-free.</p>
+<a class="button button-light" href="https://www.ceraveindia.com/" target="_blank" rel="noopener">Official website</a>
+</div>
+</article>
+
+<article class="product-card">
+<img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=85" alt="Illustrative cleanser product image">
+<div class="card-body">
+<span class="pill">BHA + LHA cleanser</span>
+<h3>Minimalist Salicylic Acid + LHA 2% Cleanser</h3>
+<p><strong>Suitable for:</strong> Oily and combination skin.</p>
+<p><strong>Key ingredients:</strong> Salicylic acid and capryloyl salicylic acid (LHA).</p>
+<p>Designed for oily skin and clogged pores. The 2% refers to the combined Salicylic Acid + LHA complex, not 2% salicylic acid alone.</p>
+<a class="button button-light" href="https://beminimalist.co/" target="_blank" rel="noopener">Official website</a>
+</div>
+</article>
+
+<article class="product-card">
+<img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=85" alt="Illustrative cleanser product image">
+<div class="card-body">
+<span class="pill">Oil-free cleanser</span>
+<h3>Neutrogena Deep Clean Facial Cleanser</h3>
+<p><strong>Suitable for:</strong> Normal to oily skin.</p>
+<p><strong>Key ingredient:</strong> Salicylic acid.</p>
+<p>An oil-free facial cleanser designed to remove dirt, excess oil and everyday impurities. The formula contains fragrance.</p>
+<a class="button button-light" href="https://www.neutrogena.in/" target="_blank" rel="noopener">Official website</a>
+</div>
+</article>
+
+<article class="product-card">
+<img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=85" alt="Illustrative cleanser product image">
+<div class="card-body">
+<span class="pill">Purifying gel</span>
+<h3>Bioderma Sébium Gel Moussant</h3>
+<p><strong>Suitable for:</strong> Combination to oily skin.</p>
+<p><strong>Key ingredients:</strong> Zinc sulfate and copper sulfate.</p>
+<p>A soap-free foaming gel designed to cleanse impurities and help control shine. Its formula contains fragrance.</p>
+<a class="button button-light" href="https://www.bioderma-india.in/" target="_blank" rel="noopener">Official website</a>
+</div>
+</article>
+
+</div>
+
+<p class="note">Product photographs are illustrative and may not show the actual branded packaging. Always check the current product label and ingredient list before purchasing.</p>
+</section>
+
+<section class="section">
+<div class="section-heading">
+<p class="eyebrow">UNDERSTAND BEFORE YOU CHOOSE</p>
+<h2>How to compare face washes.</h2>
+</div>
+
+<div class="article-layout">
+
+<h3>1. Understand your skin's needs</h3>
+<p>Oily skin produces more sebum, but that does not mean it needs an extremely harsh cleanser. A good cleanser should remove everyday residue without leaving the skin uncomfortably dry.</p>
+
+<h3>2. Understand salicylic acid</h3>
+<p>Salicylic acid is a beta hydroxy acid (BHA). It is oil-soluble and commonly used in skincare products designed for clogged pores. It is not essential for every person with oily skin.</p>
+
+<h3>3. Look at the whole formula</h3>
+<p>Do not judge a cleanser by one highlighted ingredient. Cleansing agents, fragrance, supporting ingredients and the overall formulation all influence how a product feels on the skin.</p>
+
+<h3>4. Avoid over-cleansing</h3>
+<p>Washing too frequently or using harsh products can disrupt skin comfort. Follow the product directions and avoid combining multiple exfoliating products without a good reason.</p>
+
+<h3>5. Remember that expensive does not mean better</h3>
+<p>A suitable cleanser does not need to be expensive. Consider the formula, your skin's tolerance, availability and price before choosing.</p>
+
+</div>
+</section>
+
+<section class="section">
+<p class="disclosure">SkinScope does not currently sell products or claim to have independently tested these products. The descriptions are educational summaries. Product links lead to brand websites. Any future affiliate relationships will be clearly disclosed.</p>
+</section>
+
+</main>
+
+<footer class="footer">
+<a href="index.html" class="logo">SkinScope</a>
+<p>Understand your skin. Choose with knowledge.</p>
+<div class="footer-links">
+<a href="about.html">About</a>
+<a href="journal.html">Journal</a>
+<a href="reviews.html">Reviews</a>
+<a href="privacy.html">Privacy</a>
+<a href="disclosure.html">Affiliate disclosure</a>
+</div>
+<p class="copyright">© 2026 SkinScope. Educational content only.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
