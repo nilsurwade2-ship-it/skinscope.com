@@ -1,4 +1,5 @@
+
 User-agent: *
 Allow: /
 
-Sitemap: https://nilsurwade2-ship-it.github.io/skinscope.com/sitemap.xml
+Sitemap: https://skinscope-com.nyle3699.workers.dev/sitemap.xml
