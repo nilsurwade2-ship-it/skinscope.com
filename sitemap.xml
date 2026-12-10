@@ -1,32 +1,25 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://nilsurwade2-ship-it.github.io/skinscope.com/</loc>
-  </url>
-
-  <url>
-    <loc>https://nilsurwade2-ship-it.github.io/skinscope.com/skincare.html</loc>
-  </url>
-
-  <url>
-    <loc>https://nilsurwade2-ship-it.github.io/skinscope.com/ingredients.html</loc>
-  </url>
-
-  <url>
-    <loc>https://nilsurwade2-ship-it.github.io/skinscope.com/products.html</loc>
-  </url>
-
-  <url>
-    <loc>https://nilsurwade2-ship-it.github.io/skinscope.com/grooming.html</loc>
-  </url>
-
-  <url>
-    <loc>https://nilsurwade2-ship-it.github.io/skinscope.com/journal.html</loc>
-  </url>
-
-  <url>
-    <loc>https://nilsurwade2-ship-it.github.io/skinscope.com/reviews.html</loc>
-  </url>
-
+    <url>
+        <loc>https://skinscope-com.nyle3699.workers.dev/</loc>
+    </url>
+    <url>
+        <loc>https://skinscope-com.nyle3699.workers.dev/skincare.html</loc>
+    </url>
+    <url>
+        <loc>https://skinscope-com.nyle3699.workers.dev/ingredients.html</loc>
+    </url>
+    <url>
+        <loc>https://skinscope-com.nyle3699.workers.dev/products.html</loc>
+    </url>
+    <url>
+        <loc>https://skinscope-com.nyle3699.workers.dev/grooming.html</loc>
+    </url>
+    <url>
+        <loc>https://skinscope-com.nyle3699.workers.dev/journal.html</loc>
+    </url>
+    <url>
+        <loc>https://skinscope-com.nyle3699.workers.dev/reviews.html</loc>
+    </url>
 </urlset>
